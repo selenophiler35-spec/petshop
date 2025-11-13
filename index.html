@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pawfect Companions | NYC Pet Shop</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #ffcb77;
+      padding: 20px 0;
+      text-align: center;
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1560807707-8cc77767d783?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      color: white;
+      background-blend-mode: multiply;
+      background-color: rgba(0, 0, 0, 0.4);
+      padding: 0 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      background: #ffcb77;
+      color: #333;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ffc14d;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 40px;
+      color: #444;
+    }
+
+    /* Services */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      text-align: center;
+    }
+
+    .service {
+      background: #fafafa;
+      border-radius: 12px;
+      padding: 30px 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+
+    .service h3 {
+      color: #ff8c00;
+      margin-bottom: 10px;
+    }
+
+    /* Products */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .product {
+      background: #fafafa;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+
+    .product img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .product-info {
+      padding: 20px;
+    }
+
+    .product-info h4 {
+      color: #ff8c00;
+      margin-bottom: 8px;
+    }
+
+    .product-info p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    /* Testimonials */
+    .testimonials {
+      background: #fff8f0;
+      border-radius: 12px;
+      padding: 50px 20px;
+    }
+
+    .testimonial {
+      max-width: 700px;
+      margin: 20px auto;
+      background: white;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    .testimonial p {
+      font-style: italic;
+    }
+
+    .testimonial h4 {
+      text-align: right;
+      color: #ff8c00;
+      margin-top: 10px;
+    }
+
+    /* Contact */
+    form {
+      max-width: 600px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    footer {
+      background: #ffcb77;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+      .hero p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    🐾 Pawfect Companions – NYC Pet Shop
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Where Pets Find Their Happy Place</h1>
+    <p>Premium products and loving care for New York’s fur families.</p>
+    <button class="btn">Shop Now</button>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service">
+        <h3>Pet Grooming</h3>
+        <p>Professional grooming that keeps tails wagging and fur shining.</p>
+      </div>
+      <div class="service">
+        <h3>Pet Sitting</h3>
+        <p>Going away? Leave your pets with us for love, care, and comfort.</p>
+      </div>
+      <div class="service">
+        <h3>Training Classes</h3>
+        <p>Fun and friendly obedience classes for all breeds and ages.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products">
+    <h2>Popular Products</h2>
+    <div class="products">
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1612832020724-4b3c7b8a2a4a?auto=format&fit=crop&w=800&q=80" alt="Dog Treats">
+        <div class="product-info">
+          <h4>Organic Dog Treats</h4>
+          <p>Healthy, tasty, and tail-approved snacks for your pup.</p>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1616780972680-1a2b293f7328?auto=format&fit=crop&w=800&q=80" alt="Cat Toy">
+        <div class="product-info">
+          <h4>Interactive Cat Toys</h4>
+          <p>Keep your cat active and curious all day long.</p>
+        </div>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1596495577886-d920f1fb7238?auto=format&fit=crop&w=800&q=80" alt="Pet Bed">
+        <div class="product-info">
+          <h4>Cozy Pet Beds</h4>
+          <p>Soft, comfy, and perfect for long snoozes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonial">
+      <p>“My golden retriever loves their organic treats! The team here really cares.”</p>
+      <h4>– Emma, Brooklyn</h4>
+    </div>
+    <div class="testimonial">
+      <p>“Best grooming in NYC! My cat looks fabulous every time.”</p>
+      <h4>– Sarah, Manhattan</h4>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Get In Touch</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 Pawfect Companions – New York, USA 🐾
+  </footer>
+
+</body>
+</html>
